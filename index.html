@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farrel's Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/favicon-logo.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="container">
+        <a href="#" class="logo">
+          <img src="assets/logo.svg" alt="Logo" style="width: 20px" />
+        </a>
+
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="hamburger-menu">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="container">
+        <div class="hero-content-wrapper">
+          <div class="avatar-container">
+            <img src="assets/avatar.png" alt="Foto Profil" class="avatar" />
+          </div>
+          <div class="hero-text-content">
+            <h4>
+              Hello, my name is
+              <span class="highlight">Farrel Athalla Putra</span>
+            </h4>
+            <h1>I am a Software Engineer.</h1>
+            <p>
+              A software engineer and UI/UX designer with almost 2 years of
+              experience in both fields. Passionate about creating intuitive,
+              visually engaging websites, I thrive in collaborative settings.
+              Known for adaptability and delivering high-quality results, I
+              focus on refining strategies that provide insights to stakeholders
+              while enhancing user experiences and fostering strong
+              relationships.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="container">
+        <h2>Work Experience</h2>
+        <div class="experience-grid-wrapper">
+          <img
+            src="assets/circular.svg"
+            alt="Circular"
+            class="experience-bg-circle"
+          />
+          <div class="experience-grid">
+            <article class="experience-card card-1">
+              <img src="assets/mandom.png" alt="Mandom" class="exp-icon" />
+              <div class="exp-text">
+                <h3>Web Developer Intern</h3>
+                <h6>PT Mandom Indonesia Tbk</h6>
+                <p>
+                  Developed and deployed a branding request management system
+                  for Mandom, streamlining approval workflows and enabling
+                  printable request forms, built with PHP (CodeIgniter3) and
+                  SQL.
+                </p>
+              </div>
+            </article>
+            <article class="experience-card card-2">
+              <img src="assets/SPE_ITB_SC.JPG" alt="SPE ITB" class="exp-icon" />
+              <div class="exp-text">
+                <h3>Manager of Web Development</h3>
+                <h6>SPE Bandung Institute of Technology Student Chapter</h6>
+                <p>
+                  Built website showcase of events in SPE ITB SC using NextJS
+                  and VPS.
+                </p>
+              </div>
+            </article>
+            <article class="experience-card card-3">
+              <img
+                src="assets/logo-iit-dea90d17.png"
+                alt="IIT"
+                class="exp-icon"
+              />
+              <div class="exp-text">
+                <h3>Product Designer</h3>
+                <h6>Inkubator IT</h6>
+                <p>Created UI/UX designs for client's project using Figma</p>
+              </div>
+            </article>
+            <article class="experience-card card-4">
+              <img src="assets/KSEP.png" alt="KSEP" class="exp-icon" />
+              <div class="exp-text">
+                <h3>Head of Operational</h3>
+                <h6>Kelompok Studi Ekonomi dan Pasar Modal ITB</h6>
+                <p>
+                  Developed website for KSEP ITB's needs using NextJS, Prisma
+                  and PostgreSQL
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="container">
+        <p>Here's the stacks that i am familiar with</p>
+        <div class="skills-icons">
+          <img src="assets/figma-icon.png" alt="Figma" />
+          <img src="assets/react-logo.png" alt="React" />
+          <img src="assets/typescript-logo.png" alt="Typescript" />
+          <img src="assets/cpp logo.png" alt="C++" />
+          <img src="assets/c logo.png" alt="C" />
+          <img src="assets/python-logo.png" alt="Python" />
+        </div>
+      </section>
+
+      <section id="image-showcase">
+        <div class="container image-tech-container">
+          <img src="assets/tech.png" alt="Tech" class="responsive-image-tech" />
+        </div>
+      </section>
+
+      <section id="projects" class="container">
+        <h2>Projects</h2>
+        <article class="project-card variant-right">
+          <img
+            src="assets/circular.svg"
+            alt="Circular"
+            class="project-bg-circle right-aligned"
+          />
+          <div class="project-text">
+            <h3>SPE ITB SC</h3>
+            <p>
+              A showcase website of SPE ITB SC including events, team, and many
+              more! Built with NextJS, Typescript, TailwindCSS, and VPS
+            </p>
+            <div class="project-links">
+              <a href="https://www.speitbsc.org" target="_blank"
+                >🔗 Live Demo</a
+              >
+            </div>
+          </div>
+          <div class="project-image">
+            <img src="assets/spe-web.png" alt="SPE" />
+          </div>
+        </article>
+
+        <article class="project-card variant-left">
+          <img
+            src="assets/circular.svg"
+            alt="Circular"
+            class="project-bg-circle left-aligned"
+          />
+          <div class="project-text">
+            <h3>INFEST 2025</h3>
+            <p>
+              Website for INFEST 2025, KSEP ITB's annual event on investing
+              competition and talkshow. Built with NextJS, Typescript, and
+              TailwindCSS
+            </p>
+            <div class="project-links">
+              <a href="https://www.infestbdg.com/">🔗 Live Demo</a>
+            </div>
+          </div>
+          <div class="project-image">
+            <img src="assets/infest-web.png" alt="Example Project 2" />
+          </div>
+        </article>
+
+        <article class="project-card variant-right">
+          <img
+            src="assets/circular.svg"
+            alt="Circular"
+            class="project-bg-circle right-aligned"
+          />
+          <div class="project-text">
+            <h3>Anmategra</h3>
+            <p>
+              Developing a centralized data platform for Institut Teknologi
+              Bandung, facilitating data access for 1,000+ students and staff.
+            </p>
+            <div class="project-links">
+              <a href="https://www.anmategra.com/" target="_blank"
+                >🔗 Live Demo</a
+              >
+            </div>
+          </div>
+          <div class="project-image">
+            <img src="assets/anmategra-web.png" alt="SPE" />
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact" class="container">
+      <h2>Contact</h2>
+      <p>
+        I'm currently open to new opportunities. Feel free to send me a message,
+        and let's connect!
+      </p>
+      <div class="social-links">
+        <a href="mailto:farrelxag@gmail.com" target="_blank">Email</a>
+        <a
+          href="https://www.linkedin.com/in/farrelathallaputra/"
+          target="_blank"
+          >LinkedIn</a
+        >
+        <a href="https://github.com/farrelathalla" target="_blank">GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>
